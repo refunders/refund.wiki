@@ -19,14 +19,14 @@ Before starting to work on the code, please search through the issue tracker to 
 
 ### for `refunders` group members fixing bugs:
 
-* same as above, except that bug fixes should be merged into both `/master` and `/devel`. Especially for changes to `/master`, it's critical to make sure that R CMD check passes with your changes **before** pushing your changes to the remote. If that doesn't work out for you, create a pull request from your modified branch and let the other team members help you.
+* same as above, except that bug fixes should be merged into both `/master` and `/devel`. Especially for changes to `/master`, it's critical to make sure that `R CMD check` passes with your changes **before** pushing your changes to the remote. If that doesn't work out for you, create a pull request from your modified branch and let the other team members help you.
 
 
 ## Coding standards
 
 We don't really have a lot of those at the moment, so please use your common sense and good taste. 
 In order to contribute successfully, you must have a basic understanding of Git and Github (local and remote repositories, forks, branches, pull requests, issue tracking, etc..)  and R package structure.   
-Every commit that is pushed to the remote repository triggers R CMD check performed on the preceding, current and development versions of R on Travis CI. If any of those should fail, please read the error messages and warnings carefully and fix all of them before merging anything into `/devel` or `/master` or issuing a pull request.
+Every commit that is pushed to the remote repository triggers `R CMD check` performed on the preceding, current and development versions of R on Travis CI. If any of those should fail, please read the error messages and warnings carefully and fix all of them before merging anything into `/devel` or `/master` or issuing a pull request.
 
 ### Rules:
 
@@ -35,5 +35,5 @@ Every commit that is pushed to the remote repository triggers R CMD check perfor
 
 ### Recommendations:
 
-1. Take a really good look at existing functionality in `refund` before adding new features or functions and aim for argument names, return objects and function behavior that are as similar as possible to the stuff we already have. `refund` is a collaborative endeavour with a large fluctuation of contributing members with diverse research interests and programming proficiency, so we will never have a perfect and consistent user interface. But we can at least try to become better at this :wink: 
-2. Try to avoid adding new external dependencies -- `refund` imports a **lot** of other packages as it is, we do not want this list to become even longer. More dependencies means more difficult maintenance, a greater risk name clashes, longer `R CMD check` times on Travis CI and also make it more cumbersome for people to install and use the software.
+1. Take a really good look at existing functionality in `refund` before adding new features or functions and aim for argument names, return objects and function behavior that are as similar as possible to the stuff we already have. `refund` is a collaborative endeavour with a large fluctuation of contributing members with diverse research interests and programming proficiency, so we will never have a perfect and consistent user interface. But we can at least try to become better at this... :wink: 
+2. Try to avoid adding new external dependencies -- `refund` imports a **lot** of other packages as it is, we do not want this list to become even longer. More dependencies means more difficult maintenance, a greater risk of name clashes, longer `R CMD check` times on Travis CI and also make it more cumbersome for people to install and use the software.
