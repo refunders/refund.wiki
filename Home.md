@@ -1,5 +1,5 @@
 Welcome to the refund wiki!
 
-[[Contributor's Guide]]
+[[Contributors' Guide]]
 
 [[preparing a new CRAN release]]
