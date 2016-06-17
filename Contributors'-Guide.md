@@ -24,7 +24,8 @@ This page collects guidelines for contributing to `refund`.
 ## Coding standards
 
 We don't really have a lot of those at the moment, so please use your common sense and good taste. 
-In order to contribute successfully, you must have a basic understanding of Git and Github (local and remote repositories, forks, branches, pull requests, issue tracking, etc..)  and R package structure. Every commit that is pushed to the remote repository triggers R CMD check performed on the preceding, current and development versions of R on Travis CI. If any of those fail, read the error messages carefully and fix them before merging anything into `/devel` or `/master` or issuing a pull request.
+In order to contribute successfully, you must have a basic understanding of Git and Github (local and remote repositories, forks, branches, pull requests, issue tracking, etc..)  and R package structure.   
+Every commit that is pushed to the remote repository triggers R CMD check performed on the preceding, current and development versions of R on Travis CI. If any of those fail, read the error messages carefully and fix them before merging anything into `/devel` or `/master` or issuing a pull request.
 
 ### Rules:
 
