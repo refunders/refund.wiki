@@ -1,5 +1,3 @@
-# Contributor's Guide
-
 This page collects guidelines for contributing to `refund`.
 
 ## General procedure
