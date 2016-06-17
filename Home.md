@@ -2,4 +2,4 @@ Welcome to the refund wiki!
 
 [[Contributors' Guide]]
 
-[[preparing a new CRAN release]]
+[[Preparing a new CRAN Release]]
