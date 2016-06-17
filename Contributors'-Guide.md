@@ -5,7 +5,7 @@ Before starting to work on the code, please search through the issue tracker to 
 
 ### for anybody not in the `refunders` group:
 
-* please create a fork of the repository and check out a new branch off of `\devel` to work on
+* please create a fork of the repository and check out a new branch off of `/devel` to work on
 * modify the `recipients` lines in https://github.com/refunders/refund/blob/devel/.travis.yml so **you** get the report from TravisCI about the success of `R CMD check`, not Rayman or Fabian.
 *  once you're satisfied with your changes and `R CMD check` passes, please create a pull request without the changed `.travis.yml` file
 * please remember to use Github's issue tracker -- if your changes are related to an issue there, please reference the issue in your commit messages / in the description of your pull request, see [here](https://help.github.com/articles/closing-issues-via-commit-messages/). 
